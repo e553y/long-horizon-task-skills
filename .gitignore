@@ -1,3 +1,7 @@
 .swarm-runs/
 .DS_Store
 **/.DS_Store
+
+# Kept local-only, not published
+assets/
+marketing/
